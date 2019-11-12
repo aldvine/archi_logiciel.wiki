@@ -1,7 +1,9 @@
+
+
+
+
 Données perosnnage
 
-Plugin de filtres
-
-Plugin d'envoi de mail
-
-Plugin stuff
+plugin implémentant IAfficheur
+plugin implémentant IModifier
+plugin implémenatt IConfrontation
